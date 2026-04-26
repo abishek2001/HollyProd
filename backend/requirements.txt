@@ -1,0 +1,20 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-multipart>=0.0.12
+python-dotenv>=1.0.1
+httpx>=0.27.2
+numpy>=2.1.0
+Pillow>=11.0.0
+
+openai>=1.54.0
+google-genai>=0.7.0
+
+# Script parsing / RAG
+pypdf>=5.0.1
+
+# Optional (local CV) — install manually if you want local detections
+# ultralytics>=8.3.0
+# mediapipe>=0.10.14
+# opencv-python>=4.10.0.84

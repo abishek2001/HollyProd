@@ -1,0 +1,29 @@
+node_modules/
+dist/
+dist-electron/
+out/
+.vite/
+*.log
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/store/*.db
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Uploaded scripts / generated assets
+backend/uploads/
+backend/generated/

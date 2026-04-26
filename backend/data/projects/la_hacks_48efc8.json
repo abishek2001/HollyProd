@@ -1,0 +1,338 @@
+{
+  "id": "la_hacks_48efc8",
+  "name": "LA Hacks",
+  "director_name": "Abi",
+  "created_at": 1777195040.6017878,
+  "updated_at": 1777205180.105944,
+  "status": "shooting",
+  "script": {
+    "title": "The Perfect Hackathon Video",
+    "pages": 1,
+    "summary": "A team tries to record their LA Hacks submission video but struggles with direction, framing, and storytelling. As the video progresses, their shots become more precise and cinematic. In the end, it is revealed that the entire video was directed by an AI system they built.",
+    "genres": [
+      "drama",
+      "mystery"
+    ],
+    "raw_text": "Title: The Perfect Hackathon Video\n\nGenre: Meta, cinematic, slightly mysterious, Nolan-inspired\nTone: Realistic → increasingly controlled → revealing → mind-bending\nDuration: 2–3 minutes\n\nLogline:\nA team tries to record their LA Hacks submission video but struggles with direction, framing, and storytelling. As the video progresses, their shots become more precise and cinematic. In the end, it is revealed that the entire video was directed by an AI system they built.\n\nCharacters:\n- Builder 1 (lead, slightly stressed)\n- Builder 2 (supportive, curious)\n- Actor(s) if needed\n- AI System (unseen until reveal)\n\n----------------------------------------\n\nScene 1: The Attempt\n\nLocation: dorm room / workspace\nMood: chaotic, real, imperfect\n\nVisuals:\n- messy setup\n- bad framing\n- awkward lighting\n- multiple retakes\n\nDialogue:\nBuilder 1: “Okay… let’s just record this.”\nBuilder 2: “What are we even saying?”\nBuilder 1: “Just talk about the product.”\n\nThey start recording.\n\nBuilder 1 (to camera):\n“So… we built something for LA Hacks…”\n\nThey pause.\n\nBuilder 2: “This doesn’t feel right.”\n\nPurpose:\nShow lack of direction and confusion.\n\n----------------------------------------\n\nScene 2: Friction\n\nVisuals:\n- slightly different angle, still off\n- someone adjusting camera randomly\n- still not working\n\nDialogue:\nBuilder 1: “Try a different angle?”\nBuilder 2: “Like what?”\nBuilder 1: “I don’t know.”\n\nAwkward silence.\n\nPurpose:\nHighlight that they don’t know HOW to shoot.\n\n----------------------------------------\n\nScene 3: First Shift\n\nMood: subtle change, more controlled\n\nVisuals:\n- slightly better framing\n- tighter shot\n\nDialogue:\nBuilder 1: “Let’s go tighter.”\n\nBuilder 2: “That’s better…”\n\nBuilder 1 looks at laptop briefly (do not reveal UI clearly)\n\nPurpose:\nIntroduce subtle “something is guiding them”\n\n----------------------------------------\n\nScene 4: The Scene Inside\n\nLocation: same room, but now shooting a mini scene (2 actors)\n\nMood: cinematic, emotional\n\nDialogue (actors):\nActor 1: “You keep saying everything is fine.”\nActor 2: “Because if I don’t… everything falls apart.”\n\nVisuals:\n- close-ups\n- reaction shot\n- over-the-shoulder\n\nPurpose:\nCreate real “film” content inside the demo\n\n----------------------------------------\n\nScene 5: Continuity Break\n\nVisuals:\n- prop (cup/notebook) changes position\n\nBuilder 2:\n“Wait… wasn’t that on the other side?”\n\nBuilder 1:\n“…yeah.”\n\nThey pause.\n\nThen quietly:\n“Reset it.”\n\nPurpose:\nSet up continuity intelligence\n\n----------------------------------------\n\nScene 6: Flow State\n\nMood: highly controlled, cinematic\n\nVisuals:\n- perfect framing\n- smooth transitions\n- confident shooting\n- intentional camera movement\n\nDialogue:\nBuilder 2:\n“We’re not guessing anymore.”\n\nBuilder 1:\n“…yeah.”\n\nPurpose:\nShow invisible system taking over\n\n----------------------------------------\n\nScene 7: The Question\n\nBuilder 1 (to laptop quietly):\n“What’s this scene supposed to feel like?”\n\nPause.\n\nBuilder 1 nods.\n\nBuilder 1 (to actors):\n“Play it like you’re holding something back.”\n\nActors redo scene — better performance.\n\nPurpose:\nShow AI assisting without showing it\n\n----------------------------------------\n\nScene 8: The Reveal\n\nHard cut.\n\nSwitch to product UI.\n\nVisuals:\n- story being uploaded\n- AI generating scenes\n- scene nodes appear\n- user clicks scene\n- scene playground opens\n\nVoiceover:\n\n“We didn’t just build a tool to edit video.”\n\nPause.\n\n“We built a system that understands how to create it.”\n\n----------------------------------------\n\nScene 9: System Breakdown\n\nShow:\n\n- Scene nodes\n- Playground\n- Director asking questions\n- AI responding\n- Continuity detection\n- Shot suggestions\n- 3D scene twin\n- VFX suggestions\n\nVoiceover:\n\n“We gave it a story.”\n\n“It broke it into scenes.”\n\n“Each scene became a decision system.”\n\n“And inside every scene…”\n\n“It guided every shot.”\n\n----------------------------------------\n\nScene 10: The Truth\n\nCut back to film.\n\nReplay best shots.\n\nOverlay subtle AI suggestions.\n\nVoiceover:\n\n“Every shot you just saw…”\n\n“Every angle…”\n\n“Every decision…”\n\nPause.\n\n“…was directed by Hollyprod.”\n\n----------------------------------------\n\nScene 11: Final Line\n\nBlack screen.\n\nText:\n\n“This LA Hacks submission video was directed using Hollyprod.”\n\nVoiceover:\n\n“The director wasn’t behind the camera.”\n\n“It was in the system.”\n\n----------------------------------------"
+  },
+  "characters": [
+    {
+      "id": "char_builder_1",
+      "name": "Builder 1",
+      "arc": "slightly stressed → confident and in control",
+      "scene_count": 6,
+      "line_count": 17,
+      "role": "protagonist"
+    },
+    {
+      "id": "char_builder_2",
+      "name": "Builder 2",
+      "arc": "supportive and curious → confident collaborator",
+      "scene_count": 5,
+      "line_count": 14,
+      "role": "supporting"
+    },
+    {
+      "id": "char_actor_1",
+      "name": "Actor 1",
+      "arc": "",
+      "scene_count": 1,
+      "line_count": 4,
+      "role": ""
+    },
+    {
+      "id": "char_actor_2",
+      "name": "Actor 2",
+      "arc": "",
+      "scene_count": 1,
+      "line_count": 4,
+      "role": ""
+    }
+  ],
+  "props": [
+    {
+      "id": "prop_cup",
+      "name": "cup",
+      "description": "A cup that changes position during the scene.",
+      "continuity_critical": true,
+      "scene_numbers": [
+        5
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "slug": "Scene 1: The Attempt",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The team attempts to record their submission video but struggles with direction and clarity.",
+      "intent": "Show lack of direction and confusion.",
+      "characters": [
+        "builder_1",
+        "builder_2"
+      ],
+      "props": [],
+      "dialogue_lines": 4,
+      "raw_text": "Scene 1: The Attempt\n\nLocation: dorm room / workspace\nMood: chaotic, real, imperfect\n\nVisuals:\n- messy setup\n- bad framing\n- awkward lighting\n- multiple retakes\n\nDialogue:\nBuilder 1: “Okay… let’s just record this.”\nBuilder 2: “What are we even saying?”\nBuilder 1: “Just talk about the product.”\n\nThey start recording.\n\nBuilder 1 (to camera):\n“So… we built something for LA Hacks…”\n\nThey pause.\n\nBuilder 2: “This doesn’t feel right.”\n\nPurpose:\nShow lack of direction and confusion.\n\n----------------------------------------",
+      "status": "wrapped",
+      "footage_frame_url": "/api/projects/la_hacks_48efc8/scenes/1/footage-frame",
+      "footage_filename": "WhatsApp Image 2026-04-26 at 2.59.51 AM.jpeg",
+      "camera_slots": {
+        "A": {
+          "frame_url": "/api/projects/la_hacks_48efc8/scenes/1/camera/A/frame",
+          "filename": "WhatsApp Video 2026-04-26 at 2.58.18 AM.mp4"
+        },
+        "B": {
+          "frame_url": "/api/projects/la_hacks_48efc8/scenes/1/camera/B/frame",
+          "filename": "WhatsApp Video 2026-04-26 at 2.58.18 AM.mp4"
+        }
+      },
+      "ai_suggestions": []
+    },
+    {
+      "number": 2,
+      "slug": "Scene 2: Friction",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The builders continue to struggle with camera angles and feel lost.",
+      "intent": "Highlight that they don’t know HOW to shoot.",
+      "characters": [
+        "builder_1",
+        "builder_2"
+      ],
+      "props": [],
+      "dialogue_lines": 4,
+      "raw_text": "Scene 2: Friction\n\nVisuals:\n- slightly different angle, still off\n- someone adjusting camera randomly\n- still not working\n\nDialogue:\nBuilder 1: “Try a different angle?”\nBuilder 2: “Like what?”\nBuilder 1: “I don’t know.”\n\nAwkward silence.\n\nPurpose:\nHighlight that they don’t know HOW to shoot.\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": [
+        "Start with a wide shot from the corner of the dorm room to establish the cluttered workspace and capture both builder_1 and builder_2 fumbling with the camera setup.",
+        "Use a 50mm lens for a medium close-up on builder_1’s frustrated expression as they argue about the shot, keeping the focus shallow to isolate their emotion.",
+        "Position Camera B for a low-angle shot looking up at builder_2 holding the camera, emphasizing their confusion and lack of control over the equipment.",
+        "Block builder_1 to pace in the foreground while builder_2 struggles in the background, creating depth and visual tension in a two-shot.",
+        "Use natural light from the dorm window to cast harsh shadows on the walls, reinforcing the chaotic and unpolished feel of their attempt.",
+        "Cut to a handheld POV shot from builder_2’s perspective looking through the camera viewfinder, showing shaky framing of random objects to underscore their inexperience."
+      ]
+    },
+    {
+      "number": 3,
+      "slug": "Scene 3: First Shift",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The builders start to find better framing for their shots.",
+      "intent": "Introduce subtle 'something is guiding them'.",
+      "characters": [
+        "builder_1",
+        "builder_2"
+      ],
+      "props": [],
+      "dialogue_lines": 2,
+      "raw_text": "Scene 3: First Shift\n\nMood: subtle change, more controlled\n\nVisuals:\n- slightly better framing\n- tighter shot\n\nDialogue:\nBuilder 1: “Let’s go tighter.”\n\nBuilder 2: “That’s better…”\n\nBuilder 1 looks at laptop briefly (do not reveal UI clearly)\n\nPurpose:\nIntroduce subtle “something is guiding them”\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 4,
+      "slug": "Scene 4: The Scene Inside",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The team shoots a mini scene with actors, creating emotional content.",
+      "intent": "Create real 'film' content inside the demo.",
+      "characters": [
+        "actor_1",
+        "actor_2"
+      ],
+      "props": [],
+      "dialogue_lines": 4,
+      "raw_text": "Scene 4: The Scene Inside\n\nLocation: same room, but now shooting a mini scene (2 actors)\n\nMood: cinematic, emotional\n\nDialogue (actors):\nActor 1: “You keep saying everything is fine.”\nActor 2: “Because if I don’t… everything falls apart.”\n\nVisuals:\n- close-ups\n- reaction shot\n- over-the-shoulder\n\nPurpose:\nCreate real “film” content inside the demo\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 5,
+      "slug": "Scene 5: Continuity Break",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The builders notice a continuity error with a prop.",
+      "intent": "Set up continuity intelligence.",
+      "characters": [
+        "builder_1",
+        "builder_2"
+      ],
+      "props": [
+        "cup"
+      ],
+      "dialogue_lines": 2,
+      "raw_text": "Scene 5: Continuity Break\n\nVisuals:\n- prop (cup/notebook) changes position\n\nBuilder 2:\n“Wait… wasn’t that on the other side?”\n\nBuilder 1:\n“…yeah.”\n\nThey pause.\n\nThen quietly:\n“Reset it.”\n\nPurpose:\nSet up continuity intelligence\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 6,
+      "slug": "Scene 6: Flow State",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The builders achieve a highly controlled and cinematic flow in their shooting.",
+      "intent": "Show invisible system taking over.",
+      "characters": [
+        "builder_1",
+        "builder_2"
+      ],
+      "props": [],
+      "dialogue_lines": 2,
+      "raw_text": "Scene 6: Flow State\n\nMood: highly controlled, cinematic\n\nVisuals:\n- perfect framing\n- smooth transitions\n- confident shooting\n- intentional camera movement\n\nDialogue:\nBuilder 2:\n“We’re not guessing anymore.”\n\nBuilder 1:\n“…yeah.”\n\nPurpose:\nShow invisible system taking over\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 7,
+      "slug": "Scene 7: The Question",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "Builder 1 quietly asks the laptop for guidance on the scene's emotional tone.",
+      "intent": "Show AI assisting without showing it.",
+      "characters": [
+        "builder_1"
+      ],
+      "props": [],
+      "dialogue_lines": 3,
+      "raw_text": "Scene 7: The Question\n\nBuilder 1 (to laptop quietly):\n“What’s this scene supposed to feel like?”\n\nPause.\n\nBuilder 1 nods.\n\nBuilder 1 (to actors):\n“Play it like you’re holding something back.”\n\nActors redo scene — better performance.\n\nPurpose:\nShow AI assisting without showing it\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 8,
+      "slug": "Scene 8: The Reveal",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The video cuts to the product UI, revealing the AI's role in directing the video.",
+      "intent": "Reveal the AI's involvement.",
+      "characters": [],
+      "props": [],
+      "dialogue_lines": 0,
+      "raw_text": "Scene 8: The Reveal\n\nHard cut.\n\nSwitch to product UI.\n\nVisuals:\n- story being uploaded\n- AI generating scenes\n- scene nodes appear\n- user clicks scene\n- scene playground opens\n\nVoiceover:\n\n“We didn’t just build a tool to edit video.”\n\nPause.\n\n“We built a system that understands how to create it.”\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 9,
+      "slug": "Scene 9: System Breakdown",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The voiceover explains how the AI system breaks down the story into scenes.",
+      "intent": "Explain the AI's functionality.",
+      "characters": [],
+      "props": [],
+      "dialogue_lines": 0,
+      "raw_text": "Scene 9: System Breakdown\n\nShow:\n\n- Scene nodes\n- Playground\n- Director asking questions\n- AI responding\n- Continuity detection\n- Shot suggestions\n- 3D scene twin\n- VFX suggestions\n\nVoiceover:\n\n“We gave it a story.”\n\n“It broke it into scenes.”\n\n“Each scene became a decision system.”\n\n“And inside every scene…”\n\n“It guided every shot.”\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 10,
+      "slug": "Scene 10: The Truth",
+      "title": "",
+      "location": "dorm room / workspace",
+      "time_of_day": "DAY",
+      "int_ext": "INT",
+      "synopsis": "The film cuts back to the best shots, overlaying AI suggestions.",
+      "intent": "Conclude with the AI's direction revealed.",
+      "characters": [],
+      "props": [],
+      "dialogue_lines": 0,
+      "raw_text": "Scene 10: The Truth\n\nCut back to film.\n\nReplay best shots.\n\nOverlay subtle AI suggestions.\n\nVoiceover:\n\n“Every shot you just saw…”\n\n“Every angle…”\n\n“Every decision…”\n\nPause.\n\n“…was directed by Hollyprod.”\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    },
+    {
+      "number": 11,
+      "slug": "Scene 11: Final Line",
+      "title": "",
+      "location": "N/A",
+      "time_of_day": "N/A",
+      "int_ext": "N/A",
+      "synopsis": "The screen displays a final message about the AI directing the video.",
+      "intent": "Wrap up the narrative.",
+      "characters": [],
+      "props": [],
+      "dialogue_lines": 0,
+      "raw_text": "Scene 11: Final Line\n\nBlack screen.\n\nText:\n\n“This LA Hacks submission video was directed using Hollyprod.”\n\nVoiceover:\n\n“The director wasn’t behind the camera.”\n\n“It was in the system.”\n\n----------------------------------------",
+      "status": "pending",
+      "footage_frame_url": "",
+      "footage_filename": "",
+      "camera_slots": {},
+      "ai_suggestions": []
+    }
+  ],
+  "shot_list": [],
+  "style": {
+    "references": [],
+    "palette_hex": [],
+    "tone_adjectives": [],
+    "lighting_style": "",
+    "framing_bias": "",
+    "lens_bias": "",
+    "tempo": "",
+    "mood_board_files": []
+  },
+  "session": {
+    "active_scene_number": 2,
+    "active_shot_id": null,
+    "reference_frame_path": null,
+    "view": "board",
+    "canvas_layout": {
+      "5": {
+        "x": 1537.7777913411458,
+        "y": -2.3703206380208335
+      }
+    },
+    "canvas_zoom": 0.7388339550325815,
+    "canvas_pan_x": 104.70589873038239,
+    "canvas_pan_y": 82.66834015331392
+  }
+}

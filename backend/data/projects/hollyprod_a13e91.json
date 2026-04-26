@@ -1,0 +1,34 @@
+{
+  "id": "hollyprod_a13e91",
+  "name": "HollyProd",
+  "director_name": "Abishek",
+  "created_at": 1777170534.5526118,
+  "updated_at": 1777170534.554225,
+  "status": "draft",
+  "script": {
+    "title": "",
+    "pages": 0,
+    "summary": "",
+    "genres": [],
+    "raw_text": ""
+  },
+  "characters": [],
+  "props": [],
+  "scenes": [],
+  "shot_list": [],
+  "style": {
+    "references": [],
+    "palette_hex": [],
+    "tone_adjectives": [],
+    "lighting_style": "",
+    "framing_bias": "",
+    "lens_bias": "",
+    "tempo": "",
+    "mood_board_files": []
+  },
+  "session": {
+    "active_scene_number": null,
+    "active_shot_id": null,
+    "reference_frame_path": null
+  }
+}
